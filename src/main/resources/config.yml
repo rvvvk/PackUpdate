@@ -1,0 +1,4 @@
+# Direct download link to your resource pack .zip
+pack-url: "https://example.com/pack.zip"
+# How often to check whether the file changed
+check-interval-seconds: 300

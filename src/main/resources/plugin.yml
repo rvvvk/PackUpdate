@@ -1,0 +1,11 @@
+name: PackUpdate
+version: 1.0.0
+main: dev.packupdate.PackUpdate
+api-version: '26.3'
+commands:
+  packupdate:
+    description: Accept a resource pack update, or check for one
+    usage: /packupdate <accept|later|check>
+permissions:
+  packupdate.admin:
+    default: op
